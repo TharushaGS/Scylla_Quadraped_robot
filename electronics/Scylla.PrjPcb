@@ -1,0 +1,17 @@
+[Design]
+Version=1.0
+HierarchyMode=0
+NetlistSinglePinNets=1
+AppendSheetNumberToLocalNets=0
+
+[Document1]
+DocumentPath=01-Power-and-controller.SchDoc
+AnnotationEnabled=1
+
+[Document2]
+DocumentPath=02-Sensors-and-controls.SchDoc
+AnnotationEnabled=1
+
+[Document3]
+DocumentPath=03-Servo-drive.SchDoc
+AnnotationEnabled=1

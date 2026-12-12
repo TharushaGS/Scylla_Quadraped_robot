@@ -59,7 +59,7 @@ The STM32 firmware connects the four tasks through a state machine. When the rob
 | `mechanical/body/` | Chassis and electronics enclosure CAD files |
 | `mechanical/legs/` | Leg links, servo mounts, and leg assemblies |
 | `mechanical/gripper/` | Front arm, gripper fingers, and rack-and-pinion mechanism |
-| `electronics/` | Circuit schematic |
+| [electronics/](electronics/) | [Circuit diagram (PDF)](electronics/Scylla-Wiring.pdf) and [editable Altium project](electronics/Scylla.PrjPcb) |
 | `firmware/` | STM32 project and robot control code |
 | `images/` | Robot photographs and CAD renders used in this README |
 
