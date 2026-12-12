@@ -29,7 +29,7 @@ The chassis carries the controller, power electronics, sensors, and front grippe
 The front-mounted gripper uses one **SG90 servo** to turn a pinion between two opposing racks. As the pinion rotates, the racks move in opposite directions, opening or closing the parallel fingers around the ball. A colour sensor mounted on the gripper reads the ball at pickup.
 
 <p align="center">
-  <img src="images/robot-arm.png" alt="Front-mounted robot arm and ball gripper" width="480">
+  <img src="images/robot-arm.jpeg" alt="Front-mounted robot arm and ball gripper" width="480">
 </p>
 
 ## Electronics and power
