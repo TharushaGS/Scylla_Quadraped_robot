@@ -48,6 +48,8 @@ The front-mounted gripper uses one **SG90 servo** to turn a pinion between two o
 
 ## Firmware
 
+[Arduino sketch and build instructions](firmware/README.md)
+
 The STM32 firmware connects the four tasks through a state machine. When the robot detects the ball, it switches from searching to pickup and saves the colour for delivery. After leaving the grid, it switches to wall following. Detecting the box triggers the push sequence. At the delivery point, it opens the gripper and resumes line following to reach the finish.
 
 ## Repository layout
